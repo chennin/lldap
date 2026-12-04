@@ -66,7 +66,7 @@ version = "4.12.1"
 
 [dependencies.rustls]
 default-features = false
-features = ["ring", "logging", "std", "tls12"]
+features = ["aws_lc_rs", "logging", "std", "tls12", "prefer-post-quantum"]
 version = "0.23"
 
 [dependencies.rustls-pki-types]
