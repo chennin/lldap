@@ -115,7 +115,7 @@ fn get_tls_connector(ldaps_options: &LdapsOptions) -> Result<RustlsTlsConnector>
                 message,
                 cert,
                 dss,
-                &rustls::crypto::ring::default_provider().signature_verification_algorithms,
+                &rustls::crypto::aws_lc_rs::default_provider().signature_verification_algorithms,
             )
         }
 
@@ -129,12 +129,12 @@ fn get_tls_connector(ldaps_options: &LdapsOptions) -> Result<RustlsTlsConnector>
                 message,
                 cert,
                 dss,
-                &rustls::crypto::ring::default_provider().signature_verification_algorithms,
+                &rustls::crypto::aws_lc_rs::default_provider().signature_verification_algorithms,
             )
         }
 
         fn supported_verify_schemes(&self) -> Vec<SignatureScheme> {
-            rustls::crypto::ring::default_provider()
+            rustls::crypto::aws_lc_rs::default_provider()
                 .signature_verification_algorithms
                 .supported_schemes()
         }
@@ -145,7 +145,7 @@ fn get_tls_connector(ldaps_options: &LdapsOptions) -> Result<RustlsTlsConnector>
     });
 
     let client_config = rustls::ClientConfig::builder_with_provider(
-        rustls::crypto::ring::default_provider().into(),
+        rustls::crypto::aws_lc_rs::default_provider().into(),
     )
     .with_safe_default_protocol_versions()
     .context("Failed to set default protocol versions")?
