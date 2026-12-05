@@ -70,7 +70,7 @@ features = ["chrono", "schema-language", "url", "uuid"]
 [workspace.dependencies.ldap3]
 version = "0"
 default-features = false
-features = ["sync", "tls-rustls-ring"]
+features = ["sync", "tls-rustls-aws-lc-rs"]
 
 [workspace.dependencies.ldap3_proto]
 version = "0.7"
