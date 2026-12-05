@@ -34,3 +34,7 @@ key.pem
 result
 result-*
 .direnv
+
+.cargo
+bin
+web
