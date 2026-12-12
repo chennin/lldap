@@ -1,9 +1,9 @@
 enable-email-notifications: true
 on:
-  workflow_dispatch:
   push:
     branches: 
-      - "stable-rebuilds*"
+      - stable-rebuilds*
+  workflow_dispatch:
   schedule:
     - cron: '33 14 * * 1'
       timezone: "America/New_York"
