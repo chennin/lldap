@@ -2,7 +2,8 @@ enable-email-notifications: true
 on:
   push:
     branches: 
-      - stable-rebuilds*
+      - stable-rebuilds
+      - stable-rebuilds-0.6.4
   workflow_dispatch:
   schedule:
     - cron: '33 14 * * 1'
