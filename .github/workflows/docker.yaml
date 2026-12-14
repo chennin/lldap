@@ -19,7 +19,7 @@ jobs:
         # v7.0.1
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: ${{ env.FORGEJO_REF_NAME }}
+          ref: stable-rebuilds-0.6.4
 
       - name: Install buildah
         env:
